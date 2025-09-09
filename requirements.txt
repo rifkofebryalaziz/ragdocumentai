@@ -1,0 +1,21 @@
+# inti RAG (tanpa API)
+chromadb==0.5.4
+sentence-transformers==3.0.1
+langchain-text-splitters==0.2.2
+tqdm==4.66.4
+numpy>=1.25
+pandas>=2.2
+pypdf==4.2.0
+python-docx==1.1.2
+openpyxl==3.1.5
+python-pptx==1.0.2
+
+# opsional: untuk mode generatif via OpenAI (butuh OPENAI_API_KEY)
+openai>=1.40.0
+
+# opsional audio/video → transkrip (butuh FFmpeg terpasang)
+# Hanya install jika perlu
+# torch -- versi tergantung OS / CUDA; cek situs pytorch.org utk command yang pas.
+openai-whisper==20240930
+moviepy==1.0.3
+pydub==0.25.1
